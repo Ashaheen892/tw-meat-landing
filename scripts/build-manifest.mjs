@@ -285,7 +285,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-meat-landing",
-  name: { ar: "مجموعة الملاحم واللحوم", en: "Butcher and meat" },
+  name: { ar: "مجموعة الملاحم واللحوم", en: "Saji Butcher and meat" },
   description: {
     ar: "صفحتا هبوط للملاحم ومتاجر اللحوم. الجزّار تعرض خريطة القطعيات والطلب بالوزن ودرجة الاستواء وحاسبة الشواء والثلاجة، ومشاوي تختصر الطريق إلى الثلاجة والشواء والآراء.",
     en: "Two landing pages for butchers. Al Jazzar shows a cut chart, ordering by weight, a doneness guide, a BBQ calculator and the counter. Mashawi goes straight to the counter, the BBQ calculator and reviews.",
