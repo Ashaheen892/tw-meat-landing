@@ -171,6 +171,19 @@ const components = [
     ],
   },
   {
+    title: "من الملحمة (ريلز)",
+    icon: "sicon-image",
+    name: "meat-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["بالفيديو", "On video"], title: ["شاهد التقطيع قبل الطلب", "Watch the cutting before you order"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/5213795/5213795-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/5213795/pexels-photo-5213795.jpeg?auto=compress&cs=tinysrgb&w=600", ["التقطيع", "Cutting"], ["على اللوح", "On the block"], ["القطعيات", "Cuts"], "#cuts"],
+        ["https://videos.pexels.com/video-files/5793719/5793719-sd_540_960_25fps.mp4", "https://images.pexels.com/videos/5793719/pexels-photo-5793719.jpeg?auto=compress&cs=tinysrgb&w=600", ["الوزن", "Weighing"], ["على الميزان", "On the scale"], ["اطلب بالوزن", "By weight"], "#order"],
+        ["https://videos.pexels.com/video-files/8477206/8477206-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/8477206/pexels-photo-8477206.jpeg?auto=compress&cs=tinysrgb&w=600", ["الفرم", "Mincing"], ["طازج", "Fresh"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/8477214/8477214-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/8477214/pexels-photo-8477214.jpeg?auto=compress&cs=tinysrgb&w=600", ["الشواء", "Grilling"], ["على الفحم", "On the coals"], ["حفلة الشواء", "BBQ party"], "#party"],
+      ] }),
+  },
+  {
     title: "أسئلة الجزّار",
     icon: "sicon-help",
     name: "meat-faq",
@@ -238,6 +251,13 @@ const components = [
     }),
   },
   {
+    title: "بطاقة السعر (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "meat-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["عرض الملحمة", "Butcher's special"], title: ["خصم على أول طلب", "Off your first order"], text: ["استخدم الكود ونقطّع لك مجاناً بالطريقة التي تحبها.", "Use the code and we cut it free, the way you like."], percent: ["١٠٪", "10%"], code: "JAZZAR10", note: ["على الطلبات فوق ٢٠٠ ر.س.", "On orders over SAR 200."], button: ["اطلب الآن", "Order now"], image: IMG.steaks2 }),
+  },
+  {
     title: "فوتر ورق التغليف",
     icon: "sicon-store",
     name: "kraft-footer",
@@ -254,26 +274,6 @@ const components = [
       waMessage: ["مرحباً، عندي طلب لحم", "Hello, I have a meat order"],
       waBg: "#a3231a", waInk: "#ffffff", topBg: "#24302a", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "من الملحمة (ريلز)",
-    icon: "sicon-image",
-    name: "meat-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["بالفيديو", "On video"], title: ["شاهد التقطيع قبل الطلب", "Watch the cutting before you order"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/5213795/5213795-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/5213795/pexels-photo-5213795.jpeg?auto=compress&cs=tinysrgb&w=600", ["التقطيع", "Cutting"], ["على اللوح", "On the block"], ["القطعيات", "Cuts"], "#cuts"],
-        ["https://videos.pexels.com/video-files/5793719/5793719-sd_540_960_25fps.mp4", "https://images.pexels.com/videos/5793719/pexels-photo-5793719.jpeg?auto=compress&cs=tinysrgb&w=600", ["الوزن", "Weighing"], ["على الميزان", "On the scale"], ["اطلب بالوزن", "By weight"], "#order"],
-        ["https://videos.pexels.com/video-files/8477206/8477206-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/8477206/pexels-photo-8477206.jpeg?auto=compress&cs=tinysrgb&w=600", ["الفرم", "Mincing"], ["طازج", "Fresh"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/8477214/8477214-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/8477214/pexels-photo-8477214.jpeg?auto=compress&cs=tinysrgb&w=600", ["الشواء", "Grilling"], ["على الفحم", "On the coals"], ["حفلة الشواء", "BBQ party"], "#party"],
-      ] }),
-  },
-  {
-    title: "بطاقة السعر (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "meat-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["عرض الملحمة", "Butcher's special"], title: ["خصم على أول طلب", "Off your first order"], text: ["استخدم الكود ونقطّع لك مجاناً بالطريقة التي تحبها.", "Use the code and we cut it free, the way you like."], percent: ["١٠٪", "10%"], code: "JAZZAR10", note: ["على الطلبات فوق ٢٠٠ ر.س.", "On orders over SAR 200."], button: ["اطلب الآن", "Order now"], image: IMG.steaks2 }),
   },
 ];
 
