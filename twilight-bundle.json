@@ -3457,20 +3457,20 @@
         {
             "id": "03859332-1d9c-4abe-9ab1-6db91269817e",
             "path": "templates.jazzar",
-            "category_id": "",
+            "category_id": 1337421468,
             "primary_color": "#a3231a",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/btexm6wttnzu/jazzar"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/btexm6wttnzu/jazzar",
+            "is_default": true
         },
         {
             "id": "7c309b6c-285f-4d47-8a0d-cb7b69c7e4f0",
             "path": "templates.mashawi",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#2e5d3b",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/btexm6wttnzu/mashawi"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/btexm6wttnzu/mashawi",
+            "is_default": false
         }
     ]
 }
