@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(4661503, 1500),
@@ -12,23 +12,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس السبورة",
-    icon: "sicon-store",
-    name: "chalk-bar",
-    props: { "min-height": "90px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 136×104 بكسل. تظهر بحجم ٣٤×٢٦ بكسل.",
-      bars: [
-        ["لحوم طازجة تُذبح وتُقطّع يومياً", "Fresh meat slaughtered and cut daily", "image", "", IMG.thumb, "right"],
-        ["تقطيع وتغليف حسب طلبك", "Cut and packed the way you ask", "icon", "sicon-box", "", "still"],
-        ["توصيل مبرّد في نفس اليوم", "Same-day chilled delivery", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["الجزّار", "Al Jazzar"], mark: ["طازج اليوم", "fresh today"],
-      links: [[["القطعيات", "Cuts"], "#cuts"], [["اطلب بالوزن", "By weight"], "#order"], [["حفلة الشواء", "BBQ party"], "#party"], [["الثلاجة", "Counter"], "#counter"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط ريدكس برو للعناوين والنص.",
-    }),
-  },
   {
     title: "واجهة الجزّار",
     icon: "sicon-image",
@@ -179,8 +162,8 @@ const components = [
       items: [
         ["https://videos.pexels.com/video-files/5213795/5213795-sd_540_960_30fps.mp4", "https://images.pexels.com/videos/5213795/pexels-photo-5213795.jpeg?auto=compress&cs=tinysrgb&w=600", ["التقطيع", "Cutting"], ["على اللوح", "On the block"], ["القطعيات", "Cuts"], "#cuts"],
         ["https://videos.pexels.com/video-files/5793719/5793719-sd_540_960_25fps.mp4", "https://images.pexels.com/videos/5793719/pexels-photo-5793719.jpeg?auto=compress&cs=tinysrgb&w=600", ["الوزن", "Weighing"], ["على الميزان", "On the scale"], ["اطلب بالوزن", "By weight"], "#order"],
-        ["https://videos.pexels.com/video-files/8477206/8477206-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/8477206/pexels-photo-8477206.jpeg?auto=compress&cs=tinysrgb&w=600", ["الفرم", "Mincing"], ["طازج", "Fresh"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/8477214/8477214-sd_540_960_24fps.mp4", "https://images.pexels.com/videos/8477214/pexels-photo-8477214.jpeg?auto=compress&cs=tinysrgb&w=600", ["الشواء", "Grilling"], ["على الفحم", "On the coals"], ["حفلة الشواء", "BBQ party"], "#party"],
+        ["https://videos.pexels.com/video-files/8477206/8477206-sd_540_960_24fps.mp4", "https://images.pexels.com/photos/4661503/pexels-photo-4661503.jpeg?auto=compress&cs=tinysrgb&w=1500", ["الفرم", "Mincing"], ["طازج", "Fresh"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/8477214/8477214-sd_540_960_24fps.mp4", "https://images.pexels.com/photos/20187071/pexels-photo-20187071.jpeg?auto=compress&cs=tinysrgb&w=700", ["الشواء", "Grilling"], ["على الفحم", "On the coals"], ["حفلة الشواء", "BBQ party"], "#party"],
       ] }),
   },
   {
@@ -257,30 +240,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["عرض الملحمة", "Butcher's special"], title: ["خصم على أول طلب", "Off your first order"], text: ["استخدم الكود ونقطّع لك مجاناً بالطريقة التي تحبها.", "Use the code and we cut it free, the way you like."], percent: ["١٠٪", "10%"], code: "JAZZAR10", note: ["على الطلبات فوق ٢٠٠ ر.س.", "On orders over SAR 200."], button: ["اطلب الآن", "Order now"], image: IMG.steaks2 }),
   },
-  {
-    title: "فوتر ورق التغليف",
-    icon: "sicon-store",
-    name: "kraft-footer",
-    props: { "min-height": "320px" },
-    fields: footerFields({
-      announce: ["ذبح وتقطيع يومي — توصيل مبرّد في نفس اليوم", "Daily cuts — same-day chilled delivery"],
-      brand: ["الجزّار", "Al Jazzar"], mark: ["طازج · حلال", "FRESH · HALAL"],
-      about: ["ملحمة سعودية أونلاين، نذبح ونقطّع ونوصل يومياً.", "A Saudi online butcher. We slaughter, cut and deliver daily."],
-      payBg: "#ffffff", payInk: "#1d1715", payAccent: "#a3231a",
-      col1Title: ["الملحمة", "Butcher"],
-      col1: [[["الثلاجة", "Counter"], "#counter"], [["القطعيات", "Cuts"], "#cuts"], [["اطلب بالوزن", "By weight"], "#order"]],
-      col2: [[["حفلة الشواء", "BBQ party"], "#party"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ الجزّار. جميع الحقوق محفوظة.", "© 2026 Al Jazzar. All rights reserved."],
-      waMessage: ["مرحباً، عندي طلب لحم", "Hello, I have a meat order"],
-      waBg: "#a3231a", waInk: "#ffffff", topBg: "#24302a", topInk: "#ffffff",
-    }),
-  },
 ];
 
-const tail = ["meat-scale", "meat-farms", "meat-hooks", "meat-call", "meat-offer", "kraft-footer"];
+const tail = ["meat-scale", "meat-farms", "meat-hooks", "meat-call", "meat-offer"];
 const templates = [
-  { name: "jazzar", is_default: true, primary_color: "#a3231a", order: ["chalk-bar", "butcher-hero", "cut-chart", "weigh-order", "doneness-guide", "grill-party", "meat-counter", "table-talk", "meat-reels", "meat-faq", ...tail] },
-  { name: "mashawi", is_default: false, primary_color: "#2e5d3b", order: ["chalk-bar", "butcher-hero", "meat-counter", "grill-party", "table-talk", "meat-reels", "meat-faq", ...tail] },
+  { name: "jazzar", is_default: true, primary_color: "#a3231a", order: ["butcher-hero", "cut-chart", "weigh-order", "doneness-guide", "grill-party", "meat-counter", "table-talk", "meat-reels", "meat-faq", ...tail] },
+  { name: "mashawi", is_default: false, primary_color: "#2e5d3b", order: ["butcher-hero", "meat-counter", "grill-party", "table-talk", "meat-reels", "meat-faq", ...tail] },
 ];
 
 writeBundle({

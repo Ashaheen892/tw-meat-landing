@@ -84,9 +84,6 @@ export const baseCss = `
 html[data-lp-editing="0"] .mt-empty, html[data-lp-editing="0"] .mt-hint { display: none !important; }
 .mt-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.mt-host) { background: #f6f1ea; }
-html.mt-mode-light { ${LIGHT} }
-html.mt-mode-dark { ${DARK} }
-html.mt-mode-dark body:has(.mt-host) { background: #141110; }
 .component-card:has(> .mt-host:not(:empty)) { min-height: 0; }
 .mt-root {
   ${LIGHT}
@@ -95,13 +92,8 @@ html.mt-mode-dark body:has(.mt-host) { background: #141110; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--mt-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.mt-kit-font .mt-root { --display:'Readex Pro', sans-serif; --sans:'Readex Pro', system-ui, sans-serif; font-family: var(--sans); }
 .mt-root.mt-light { ${LIGHT} }
-.mt-root.mt-dark, html.mt-mode-dark .mt-root.mt-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.mt-mode-light) body:has(.mt-host) { background: #141110; }
-  html:not(.mt-mode-light) .mt-root.mt-auto { ${DARK} }
-}
+.mt-root.mt-dark { ${DARK} }
 .mt-root *, .mt-root *::before, .mt-root *::after { box-sizing: border-box; }
 .mt-root img { max-width: 100%; display: block; }
 .mt-root :where(a) { color: inherit; text-decoration: none; }
